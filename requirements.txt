@@ -1,0 +1,55 @@
+# Core Data Science
+pandas
+numpy
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+
+# NLP
+transformers
+sentence-transformers
+spacy
+nltk
+gensim
+bertopic
+
+# Time Series
+prophet
+statsmodels
+
+# Association Rules
+mlxtend
+
+# Survival Analysis
+lifelines
+
+# Dashboard
+dash
+dash-bootstrap-components
+pydeck
+
+# Geospatial
+geopy
+folium
+
+# Data Collection
+kaggle
+requests
+beautifulsoup4
+
+# Utilities
+python-dotenv
+tqdm
+joblib
+
+# Jupyter
+jupyter
+ipykernel
